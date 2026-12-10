@@ -53,7 +53,7 @@
         </figure>
         <div class="about-content">
           <p>
-            Currently focused on building the software and hardware systems supporting my personal projects. Completing coursework for my education. Chasing wealth to build national infrastructure that will safely usher a new era of technological advancement. Space Exploration is the next frontier, this is my mission. I am looking to work with international-relations, defense contracting, and all aeronautical goverment agencies/ companies.          </p>
+            Currently focused on building the software and hardware systems supporting my personal projects. Completing coursework for my education. Chasing wealth to build national infrastructure that will safely usher a new era of technological advancement. Space Exploration is the next frontier, this is my mission. I am looking to work with international-relations, defense contracting, and all aeronautical government agencies/ companies.          </p>
           <div class="about-actions">
             <!-- Place your PDF at assets/docs/Ilex_Travis_Resume.pdf -->
             <a href="assets/docs/Ilex_Travis_Resume.pdf" class="btn btn-primary" download>Download Resume</a>
@@ -67,7 +67,20 @@
     <section id="projects" class="projects">
       <h2>Featured Projects</h2>
       <div class="project-grid">
+                <article class="project-card">
+          <h3>Satellite Telemetry &amp; Ground-Station Link</h3>
+          <p class="project-tags">C++17 &middot; Python &middot; UDP Sockets &middot; CCSDS</p>
+          <p>Multi-threaded C++17 binary telemetry engine implementing CCSDS 133.0-B-2 bit-level packing, CRC-16 validation, and a cross-platform UDP listener with JSONL anomaly logging, paired with a Python SGP4 ground-station Doppler &amp; pass tracker.</p>
+          <a href="https://github.com/ilex-dallascollege-travis/sat-telemetry-link" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </article>
+
         <article class="project-card">
+          <h3>3-DOF Flight Dynamics &amp; ProNav Interceptor Simulator</h3>
+          <p class="project-tags">Python &middot; RK4 &middot; 3D ProNav &middot; WGS-84</p>
+          <p>Modular 3-DOF aerospace trajectory simulator with RK4 integration, WGS-84 J2 gravity, rotating ECI/ECEF frames, ISA 1976 atmosphere, Mach drag, and 3D Augmented ProNav Hit-to-Kill guidance streaming live CCSDS UDP telemetry into sat-telemetry-link.</p>
+          <a href="https://github.com/ilex-dallascollege-travis/flight-dynamics-sim" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </article>
+<article class="project-card">
           <h3>Pressurized Launch &amp; Telemetry System</h3>
           <p class="project-tags">Embedded Systems · C/C++ · Hardware</p>
           <p>Engineered a scratch-built pressurized launch platform integrating a load-bearing structural frame, functional tank assembly, and closed-loop electronic feedback across sensors with automated telemetry logging for pressure regulation and post-test diagnostics.</p>
