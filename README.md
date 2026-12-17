@@ -49,21 +49,16 @@ The project emphasizes lightweight architecture, performance-conscious developme
 
 ## Project Structure
 
-```text
 portfolio-site/
-│
-├── index.html          # Semantic HTML5 structure and page sections
-│
-├── styles.css          # Design system, layouts, and responsive styling
-│
-├── script.js           # Navigation, scroll tracking, and interactions
-│
+├── index.html          # Semantic HTML5 (Hero, About, 3-Resume Hub, Projects, Capabilities, Contact)
+├── styles.css          # Design tokens, responsive grids, resume tabs, and lightbox styling
+├── script.js           # Mobile nav, scroll spy, resume tabs, photo lightbox, clipboard copy, async form
+├── _headers            # Cloudflare Pages security headers (CSP, HSTS, X-Frame-Options)
 └── assets/
-    │
-    ├── images/         # Portrait photography and project visuals
-    │
-    └── docs/           # Downloadable PDF resume
-```
+    ├── docs/           # 3 track-specific PDF resumes (Aerospace/Mech, Machining, General)
+    └── images/
+        ├── headshot.svg
+        └── projects/   # Engineering plots and hardware build photography
 
 ---
 

@@ -8,7 +8,6 @@ if (menuToggle && navLinks) {
     menuToggle.setAttribute("aria-expanded", String(isOpen));
   });
 
-  // Automatically close the mobile drawer when a link is clicked
   navLinks.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => {
       navLinks.classList.remove("open");
@@ -39,28 +38,119 @@ const sectionObserver = new IntersectionObserver(
 
 sections.forEach((section) => sectionObserver.observe(section));
 
-// 3. One-Click Email Copy
-const copyBtn = document.getElementById("copy-email");
+// 3. Multi-Track Resume Tabs
+const resumeTabs = document.querySelectorAll(".resume-tab");
+const resumePanels = document.querySelectorAll(".resume-panel");
 
-if (copyBtn) {
-  copyBtn.addEventListener("click", async () => {
-    const email = copyBtn.dataset.email;
-    const originalText = copyBtn.textContent;
+resumeTabs.forEach((tab) => {
+  tab.addEventListener("click", () => {
+    const targetKey = tab.dataset.tab;
+
+    resumeTabs.forEach((t) => {
+      const isActive = t === tab;
+      t.classList.toggle("active", isActive);
+      t.setAttribute("aria-selected", String(isActive));
+    });
+
+    resumePanels.forEach((panel) => {
+      const isMatch = panel.id === `panel-${targetKey}`;
+      panel.classList.toggle("active", isMatch);
+      panel.hidden = !isMatch;
+    });
+  });
+});
+
+// 4. Project Image Gallery, Graceful Missing-Photo Fallback & Lightbox
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+const lightboxCaption = document.getElementById("lightbox-caption");
+const lightboxClose = document.getElementById("lightbox-close");
+const lightboxBackdrop = document.getElementById("lightbox-backdrop");
+
+function openLightbox(src, alt, caption) {
+  if (!lightbox || !lightboxImg || !lightboxCaption) return;
+  lightboxImg.src = src;
+  lightboxImg.alt = alt || "Project photo";
+  lightboxCaption.textContent = caption || alt || "";
+  lightbox.hidden = false;
+  document.body.style.overflow = "hidden";
+}
+
+function closeLightbox() {
+  if (!lightbox || !lightboxImg) return;
+  lightbox.hidden = true;
+  lightboxImg.src = "";
+  document.body.style.overflow = "";
+}
+
+// Hide un-uploaded main project photos cleanly instead of showing broken icons
+document.querySelectorAll(".zoomable-img").forEach((img) => {
+  const hideFigure = () => {
+    const fig = img.closest(".project-media");
+    if (fig) fig.hidden = true;
+  };
+  img.addEventListener("error", hideFigure);
+  if (img.complete && img.naturalWidth === 0) hideFigure();
+
+  img.addEventListener("click", () => {
+    openLightbox(img.src, img.alt, img.dataset.caption);
+  });
+});
+
+// Hide un-uploaded thumbnails cleanly; open lightbox when present
+document.querySelectorAll(".thumb-btn").forEach((btn) => {
+  const img = btn.querySelector("img");
+  const hideThumb = () => {
+    btn.hidden = true;
+    const strip = btn.closest(".project-thumbs");
+    if (strip && !strip.querySelector(".thumb-btn:not([hidden])")) {
+      strip.hidden = true;
+    }
+  };
+
+  if (img) {
+    img.addEventListener("error", hideThumb);
+    if (img.complete && img.naturalWidth === 0) hideThumb();
+  }
+
+  btn.addEventListener("click", () => {
+    openLightbox(
+      btn.dataset.src,
+      img ? img.alt : "Project photo",
+      btn.dataset.caption
+    );
+  });
+});
+
+if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
+if (lightboxBackdrop) lightboxBackdrop.addEventListener("click", closeLightbox);
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && lightbox && !lightbox.hidden) {
+    closeLightbox();
+  }
+});
+
+// 5. One-Click Email Copy (supports multiple copy buttons)
+document.querySelectorAll("[data-email]").forEach((btn) => {
+  btn.addEventListener("click", async () => {
+    const email = btn.dataset.email;
+    const originalText = btn.textContent;
 
     try {
       await navigator.clipboard.writeText(email);
-      copyBtn.textContent = "Copied to clipboard!";
+      btn.textContent = "Copied to clipboard!";
     } catch {
-      copyBtn.textContent = email;
+      btn.textContent = email;
     }
 
     setTimeout(() => {
-      copyBtn.textContent = originalText;
+      btn.textContent = originalText;
     }, 2000);
   });
-}
+});
 
-// 4. Async Contact Form Handler
+// 6. Async Contact Form Handler
 const contactForm = document.getElementById("contact-form");
 const formStatus = document.getElementById("form-status");
 
@@ -71,7 +161,7 @@ if (contactForm && formStatus) {
 
     if (contactForm.action.includes("your-form-id")) {
       formStatus.textContent =
-        "Form UI verified! Connect your Formspree ID in Stage 5 to receive live messages.";
+        "Form UI verified! Connect your Formspree ID to receive live messages.";
       formStatus.classList.add("success");
       contactForm.reset();
       return;

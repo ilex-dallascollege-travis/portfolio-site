@@ -6,7 +6,7 @@
   <title>Ilex Travis | Engineering &amp; Software Portfolio</title>
   <meta name="description" content="Personal portfolio and project showcase for Ilex Travis.">
   <meta property="og:title" content="Ilex Travis | Engineering &amp; Software Portfolio">
-  <meta property="og:description" content="Embedded systems, quantitative software engineering, and technical prototyping portfolio.">
+  <meta property="og:description" content="Embedded systems, aerospace engineering, precision machining, and quantitative software portfolio.">
   <meta property="og:type" content="website">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%232563eb'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-size='50' font-weight='700'>IT</text></svg>">
   <link rel="stylesheet" href="styles.css">
@@ -22,6 +22,7 @@
       </button>
       <ul class="nav-links" id="nav-links">
         <li><a href="#about">About</a></li>
+        <li><a href="#resumes">Resumes</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#capabilities">Capabilities</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -32,13 +33,14 @@
   <main>
     <!-- 1. Hero Section -->
     <section id="hero" class="hero">
-      <p class="eyebrow">Engineering &amp; Quantitative Systems</p>
-      <h1> Founder, Cloak Consulting. Aspiring Aerospace Engineer, Engineering Student. </h1>
+      <p class="eyebrow">Irving, TX &middot; Aerospace, Mechanical &amp; Systems Engineering</p>
+      <h1>Founder, Cloak Consulting. Aspiring Aerospace Engineer, Engineering Student.</h1>
       <p class="hero-summary">
-         Building embedded hardware, software, and data-driven systems. Designing practical technical solutions from scratch—from closed-loop hardware controllers to algorithmic software pipelines. Constantly aiming for the stars, and bringing us closer to them. Keeping U.S. and global allies safe with defense technology advancements. I am an advocate for Artificial-Intelligence and executive function relating to AI.
+        Building embedded hardware, software, and data-driven systems. Designing practical technical solutions from scratch—from closed-loop hardware controllers to algorithmic software pipelines. Constantly aiming for the stars, and bringing us closer to them. Keeping U.S. and global allies safe with defense technology advancements. I am an advocate for Artificial-Intelligence and executive function relating to AI.
       </p>
       <div class="cta-group">
         <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#resumes" class="btn btn-secondary">View 3 Resumes</a>
         <a href="#contact" class="btn btn-secondary">Contact Me</a>
       </div>
     </section>
@@ -48,114 +50,213 @@
       <h2>About Me</h2>
       <div class="about-grid">
         <figure class="about-photo">
-          <!-- Place your headshot at assets/images/headshot.svg -->
           <img src="assets/images/headshot.svg" alt="Portrait of Ilex Travis">
         </figure>
         <div class="about-content">
           <p>
-            Currently focused on building the software and hardware systems supporting my personal projects. Completing coursework for my education. Chasing wealth to build national infrastructure that will safely usher a new era of technological advancement. Space Exploration is the next frontier, this is my mission. I am looking to work with international-relations, defense contracting, and all aeronautical government agencies/ companies.          </p>
+            Currently focused on building the software and hardware systems supporting my personal projects. Completing coursework for my education. Chasing wealth to build national infrastructure that will safely usher a new era of technological advancement. Space Exploration is the next frontier, this is my mission. I am looking to work with international-relations, defense contracting, and all aeronautical government agencies/ companies.
+          </p>
           <div class="about-actions">
-            <!-- Place your PDF at assets/docs/Ilex_Travis_Resume.pdf -->
-            <a href="assets/docs/Ilex_Travis_Resume.pdf" class="btn btn-primary" download>Download Resume</a>
+            <a href="#resumes" class="btn btn-primary">Download Resume</a>
             <a href="#contact" class="btn btn-secondary">Hire / Work With Me</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 3. Projects Showcase -->
+    <!-- 3. 3-Resume Hub -->
+    <section id="resumes" class="resumes">
+      <h2>Resumes by Track</h2>
+      <p class="resumes-intro">
+        Select the track relevant to your role to review tailored highlights on-page or download the dedicated PDF. Irving, TX &middot; U.S. Citizen.
+      </p>
+
+      <div class="resume-tabs" role="tablist" aria-label="Resume Tracks">
+        <button type="button" class="resume-tab active" role="tab" aria-selected="true" aria-controls="panel-aerospace" data-tab="aerospace">
+          Aerospace &amp; Mechanical Engineering
+        </button>
+        <button type="button" class="resume-tab" role="tab" aria-selected="false" aria-controls="panel-machining" data-tab="machining">
+          Precision Machining &amp; Manufacturing
+        </button>
+        <button type="button" class="resume-tab" role="tab" aria-selected="false" aria-controls="panel-general" data-tab="general">
+          General Purpose &amp; Operations
+        </button>
+      </div>
+
+      <!-- Panel 1: Aerospace & Mechanical Engineering -->
+      <div id="panel-aerospace" class="resume-panel active" role="tabpanel">
+        <div class="resume-panel-header">
+          <div>
+            <h3>Aerospace &amp; Mechanical Engineering Resume</h3>
+            <p class="resume-meta">For aerospace, defense, GNC, embedded telemetry, and mechanical R&amp;D roles &middot; Irving, TX</p>
+          </div>
+        </div>
+        <ul class="resume-highlights">
+          <li><strong>Mechanical Engineering Intern — Dallas College (Aug 2026 – Present):</strong> Derived tilt-arm static torque profiles (&tau;(&theta;) = 399.8 cos(&theta;) in-lbf across 0&deg;–60&deg; for a 25 lb payload), sized a 10:1 worm-gear reduction (6 in., 60-tooth gear; 6-start worm; 2x safety factor; 12V/24V budget), machined functional hardware on a manual vertical knee mill, and built ESP32/Arduino pressure controls with an HTML telemetry dashboard.</li>
+          <li><strong>Aerospace &amp; GNC Software:</strong> 3-DOF ProNav Flight Dynamics Simulator (RK4, WGS-84 J2, 7-layer ISA 1976, 0.00 m Hit-to-Kill CPA, 8-point V&amp;V) and multi-threaded C++17 CCSDS 133.0-B-2 Satellite Telemetry &amp; Python SGP4 Ground-Station Link (201 live UDP frames, zero framing errors).</li>
+          <li><strong>Embedded &amp; Security:</strong> Arduino C++ UART/ADC finite-state launch controller and Sentinel-WAF Python reverse-proxy firewall (10/10 red-team pass rate).</li>
+          <li><strong>Education &amp; Leadership:</strong> Dallas College A.S. Pre-Mechanical/Aerospace Engineering (Expected May 2027), UR@DC Research Candidate, ASME, DC Racing SAE, Eastfield Mechatronics, SGA Senate VP, NTMA North Texas Recruitment Student Officer.</li>
+        </ul>
+        <div class="resume-actions">
+          <a href="assets/docs/Ilex-Travis-Aerospace-Mechanical-Resume.pdf" class="btn btn-primary" download>Download Aerospace / Mechanical PDF</a>
+          <a href="assets/docs/Ilex-Travis-Aerospace-Mechanical-Resume.pdf" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">View PDF in Browser</a>
+        </div>
+      </div>
+
+      <!-- Panel 2: Precision Machining & Manufacturing -->
+      <div id="panel-machining" class="resume-panel" role="tabpanel" hidden>
+        <div class="resume-panel-header">
+          <div>
+            <h3>Precision Machining &amp; Manufacturing Resume</h3>
+            <p class="resume-meta">For machine shops, CNC/manual machining, electromechanical fabrication, and manufacturing roles &middot; Irving, TX</p>
+          </div>
+        </div>
+        <ul class="resume-highlights">
+          <li><strong>Manual Machining &amp; Fabrication — Richland Campus Machining Lab (Aug 2026 – Present):</strong> Operated a manual vertical knee mill to fabricate completed functional hardware from raw stock; assembled and iterated aluminum structural frames, breech/barrel mounts, and pneumatic assemblies.</li>
+          <li><strong>CNC &amp; 5-Axis CAM Technical Mentorship:</strong> 1-on-1 CNC fundamentals instruction and shadowing of lead machinists and faculty programming/machining 5-axis CNC aluminum fixtures (including a slotted potentiometer mount).</li>
+          <li><strong>Drivetrain, Controls &amp; Blueprints:</strong> Blueprint/dimensional drawing interpretation, worm-gear and torque sizing, CAD assembly collaboration, solenoid/sensor wiring, and repeatable bench testing.</li>
+          <li><strong>Industrial Field Operations &amp; Leadership:</strong> Operations Lead / Subcontractor at MLS Flooring (May 2024 – Aug 2026, 8–10 hr industrial shifts, crew &amp; safety compliance) and NTMA North Texas Recruitment Student Officer &amp; Manufacturing &amp; Machining Club member.</li>
+        </ul>
+        <div class="resume-actions">
+          <a href="assets/docs/Ilex-Travis-Machining-Manufacturing-Resume.pdf" class="btn btn-primary" download>Download Machining / Manufacturing PDF</a>
+          <a href="assets/docs/Ilex-Travis-Machining-Manufacturing-Resume.pdf" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">View PDF in Browser</a>
+        </div>
+      </div>
+
+      <!-- Panel 3: General Purpose -->
+      <div id="panel-general" class="resume-panel" role="tabpanel" hidden>
+        <div class="resume-panel-header">
+          <div>
+            <h3>General Purpose Resume</h3>
+            <p class="resume-meta">For general recruiters, operations, management, consulting, and cross-functional technical roles &middot; Irving, TX</p>
+          </div>
+        </div>
+        <ul class="resume-highlights">
+          <li><strong>Founder &amp; Independent Consultant — Cloak Consulting (Nov 2026 – Present):</strong> Deliver structured career strategy, resume development, and analytical milestone plans while managing client intake and deliverables independently.</li>
+          <li><strong>Operations &amp; Field Leadership:</strong> Operations Lead / Subcontractor at MLS Flooring &amp; EPC Flooring (May 2024 – Aug 2026) overseeing crews, daily assignments, vendor communications, and material logistics across active sites.</li>
+          <li><strong>Retail Management &amp; Security:</strong> Store Protection Specialist at Ross Dress For Less (2026), Assistant Manager at Dollar Tree (Feb – May 2024), and Shift Manager at Taco Bell (Aug 2023 – Feb 2024) managing scheduling, inventory, bank deposits, and loss prevention.</li>
+          <li><strong>Technical &amp; Academic Foundation:</strong> Dallas College A.S. Mechanical Engineering (Expected May 2027), SGA Senate VP, NSBE, PTK, NSLS, STEM League, plus C++17, Python, Linux/Bash, PowerShell, and Git/GitHub engineering projects.</li>
+        </ul>
+        <div class="resume-actions">
+          <a href="assets/docs/Ilex-Travis-General-Purpose-Resume.pdf" class="btn btn-primary" download>Download General Purpose PDF</a>
+          <a href="assets/docs/Ilex-Travis-General-Purpose-Resume.pdf" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">View PDF in Browser</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Projects Showcase -->
     <section id="projects" class="projects">
-      <h2>Featured Projects</h2>
+      <h2>Featured Projects &amp; Lab Hardware</h2>
       <div class="project-grid">
-                <article class="project-card">
-          <h3>Satellite Telemetry &amp; Ground-Station Link</h3>
-          <p class="project-tags">C++17 &middot; Python &middot; UDP Sockets &middot; CCSDS</p>
-          <p>Multi-threaded C++17 binary telemetry engine implementing CCSDS 133.0-B-2 bit-level packing, CRC-16 validation, and a cross-platform UDP listener with JSONL anomaly logging, paired with a Python SGP4 ground-station Doppler &amp; pass tracker.</p>
-          <a href="https://github.com/ilex-dallascollege-travis/sat-telemetry-link" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        <article class="project-card">
+          <h3>Pressurized Telemetry Rocket Launcher &amp; Machining Lab Hardware</h3>
+          <p class="project-tags">Mechanical Design &middot; Knee Mill &amp; 5-Axis CNC &middot; ESP32/Arduino &middot; Aug 2026 – Present</p>
+          <p>
+            Derived tilt-arm static torque profiles (&tau;(&theta;) = 399.8 cos(&theta;) in-lbf across 0&deg;–60&deg; for a 25 lb payload) and sized a 10:1 worm-gear reduction (6 in., 60-tooth gear; 6-start worm; 2x safety factor; 12V/24V power budget). Fabricated functional hardware from raw stock on a manual vertical knee mill, participated in 1-on-1 CNC and 5-axis CAM mentorship (slotted potentiometer mount), and built ESP32/Arduino closed-loop pressure controls with a custom HTML telemetry dashboard.
+          </p>
+          <a href="#contact">Request Technical Spec Sheet &rarr;</a>
         </article>
 
         <article class="project-card">
           <h3>3-DOF Flight Dynamics &amp; ProNav Interceptor Simulator</h3>
-          <p class="project-tags">Python &middot; RK4 &middot; 3D ProNav &middot; WGS-84</p>
-          <p>Modular 3-DOF aerospace trajectory simulator with RK4 integration, WGS-84 J2 gravity, rotating ECI/ECEF frames, ISA 1976 atmosphere, Mach drag, and 3D Augmented ProNav Hit-to-Kill guidance streaming live CCSDS UDP telemetry into sat-telemetry-link.</p>
-          <a href="https://github.com/ilex-dallascollege-travis/flight-dynamics-sim" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-        </article>
-<article class="project-card">
-          <h3>Pressurized Launch &amp; Telemetry System</h3>
-          <p class="project-tags">Embedded Systems · C/C++ · Hardware</p>
-          <p>Engineered a scratch-built pressurized launch platform integrating a load-bearing structural frame, functional tank assembly, and closed-loop electronic feedback across sensors with automated telemetry logging for pressure regulation and post-test diagnostics.</p>
-          <a href="#" target="_blank" rel="noopener noreferrer">View Documentation</a>
+          <p class="project-tags">Python &middot; NumPy / SciPy &middot; RK4 &middot; 3D Augmented ProNav &middot; WGS-84</p>
+          <p>
+            Modular 3-DOF trajectory simulator using RK4 integration (&lt;1e-6 1-orbit energy drift), WGS-84 J2 gravity, rotating ECI/ECEF frames, 7-layer ISA 1976 atmosphere, transonic Mach drag, wind shear, Sutton-Graves aero-heating, and multi-stage propulsion. Features 3D Augmented Proportional Navigation (25 g saturation, adaptive 1,000 Hz terminal stepping, evasive targets, 0.00 m Hit-to-Kill CPA at Mach 7.42), an 8-point V&amp;V suite, and live CCSDS UDP downlink.
+          </p>
+          <a href="https://github.com/ilex-dallascollege-travis/flight-dynamics-sim" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
         </article>
 
-<article class="project-card">
-  <h3>Sentinel-WAF — Web Application Firewall &amp; Red-Team Suite</h3>
-       <p class="project-tags">Python · Cybersecurity · HTTP Reverse Proxy · Red / Blue Team</p>
-       <p>
-         Zero-dependency Python reverse-proxy WAF intercepting live HTTP traffic with
-         double-URL-decoded signature inspection (SQLi, XSS, path traversal, command
-         injection, and scanner detection), a thread-safe token-bucket rate limiter
-         with 4-strike auto-IP jail, and JSONL threat telemetry. Verified 10/10 (100%)
-         by an automated 5-phase Red-Team exploit harness.
-       </p>
-       <a href="https://github.com/ilex-dallascollege-travis/sentinel-waf" target="_blank" rel="noopener noreferrer">
-         View Source on GitHub
-       </a>
-     </article>
+        <article class="project-card">
+          <h3>Satellite Telemetry &amp; Ground-Station Link</h3>
+          <p class="project-tags">C++17 &middot; Python &middot; UDP Sockets (Winsock2/POSIX) &middot; CCSDS 133.0-B-2</p>
+          <p>
+            Multi-threaded C++17 binary telemetry engine implementing CCSDS 133.0-B-2 bit-level header packing, 12-byte payload serialization, CRC-16/CCITT-FALSE validation (check vector 0x29B1), and a cross-platform Winsock2/POSIX UDP listener with JSONL anomaly logging. Paired with a Python SGP4 ground-station tracker ingesting CelesTrak orbital elements; validated end-to-end across 201 live UDP frames with zero framing errors.
+          </p>
+          <a href="https://github.com/ilex-dallascollege-travis/sat-telemetry-link" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Sentinel-WAF — Web Application Firewall &amp; Red-Team Suite</h3>
+          <p class="project-tags">Python &middot; Cybersecurity &middot; HTTP Reverse Proxy &middot; Red / Blue Team</p>
+          <p>
+            Zero-dependency Python reverse-proxy WAF intercepting live HTTP traffic with double-URL-decoded signature inspection (SQLi, XSS, path traversal, command injection, and scanner detection), a thread-safe token-bucket rate limiter with 4-strike auto-IP jail, and JSONL threat telemetry. Verified 10/10 (100%) by an automated 5-phase Red-Team exploit harness.
+          </p>
+          <a href="https://github.com/ilex-dallascollege-travis/sentinel-waf" target="_blank" rel="noopener noreferrer">View Source on GitHub &rarr;</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Embedded Pressure Regulation &amp; Launch Controller</h3>
+          <p class="project-tags">Arduino C++ &middot; UART &middot; ADC &middot; Finite-State Machine (FSM)</p>
+          <p>
+            Architected an Arduino C++ finite-state controller featuring a multi-base (binary / 0x hex) 9600-baud UART and keypad parser with A0 analog ADC fallback to regulate compressor PSI and drive an automated 16&times;2 LCD/LED launch countdown with deterministic safety states.
+          </p>
+          <a href="#contact">Request Circuit &amp; Firmware Notes &rarr;</a>
+        </article>
 
         <article class="project-card">
           <h3>Algorithmic Trading Engine</h3>
-          <p class="project-tags">Python · MQL5 · Quantitative Analysis</p>
-          <p>Automated Forex Execution & Analytics System - Deployed an automated MQL5 execution engine running EMA 5/15 crossover logic with spread filtering and CSV trade logging across 7 M1 FX pairs, paired with a Python post-trade analyzer and HTML equity-curve diagnostics dashboard.<p>
-          <a href="#" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-        </article>
-
-        <article class="project-card">
-          <h3>Arduino Pressure Regulator &amp; Launch Controller</h3>
-          <p class="project-tags">Arduino · C++ · Serial Protocols</p>
-          <p>Architected an Arduino C++ finite-state controller in Tinkercad featuring a multi-base (binary/0x hex) 9600-baud UART/keypad parser with A0 analog ADC fallback to regulate simulated compressor PSI and drive an automated 16x2 LCD/LED launch countdown.</p>
-          <a href="#" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+          <p class="project-tags">Python &middot; MQL5 &middot; Quantitative Analysis &middot; HTML Diagnostics</p>
+          <p>
+            Automated Forex Execution &amp; Analytics System — deployed an automated MQL5 execution engine running EMA 5/15 crossover logic with spread filtering and CSV trade logging across 7 M1 FX pairs, paired with a Python post-trade analyzer and custom HTML equity-curve diagnostics dashboard.
+          </p>
+          <a href="#contact">Request Architecture Summary &rarr;</a>
         </article>
       </div>
     </section>
 
-    <!-- 4. Capabilities & Services -->
+    <!-- 5. Capabilities & Leadership -->
     <section id="capabilities" class="capabilities">
-      <h2>Capabilities &amp; Services</h2>
+      <h2>Capabilities &amp; Leadership</h2>
       <div class="capabilities-grid">
         <div class="capability-group">
-          <h3>Software &amp; Automation</h3>
+          <h3>Aerospace, GNC &amp; Systems</h3>
           <ul>
-            <li>Python, C, C++, Linux/Bash</li>
-            <li>Algorithmic systems &amp; data pipelines</li>
-            <li>Front-end web engineering (HTML, CSS, JS)</li>
+            <li>3-DOF Flight Dynamics &amp; RK4 Integration</li>
+            <li>3D Augmented ProNav (APN) &amp; CPA Solvers</li>
+            <li>WGS-84 J2, ECI/ECEF, ISA 1976 &amp; SGP4</li>
+            <li>CCSDS 133.0-B-2, CRC-16 &amp; Automated V&amp;V</li>
           </ul>
         </div>
         <div class="capability-group">
-          <h3>Hardware &amp; Engineering</h3>
+          <h3>Machining &amp; Lab Hardware</h3>
           <ul>
-            <li>Embedded microcontrollers &amp; telemetry</li>
-            <li>Aerodynamic &amp; trajectory modeling</li>
-            <li>Technical schematics &amp; prototyping</li>
+            <li>Manual Vertical Knee Mill (raw stock to part)</li>
+            <li>1-on-1 CNC &amp; 5-Axis CAM Mentorship</li>
+            <li>Load-Path, Torque &amp; Worm-Gear Sizing</li>
+            <li>Blueprint Reading, CAD &amp; Bench Testing</li>
           </ul>
         </div>
         <div class="capability-group">
-          <h3>Collaboration</h3>
+          <h3>Software, Embedded &amp; Security</h3>
           <ul>
-            <li>Full-time engineering &amp; technical roles</li>
-            <li>Custom technical prototyping &amp; scripting</li>
-            <li>Career &amp; technical documentation consulting</li>
+            <li>C, C++ (C++17), Python (NumPy, SciPy, Matplotlib)</li>
+            <li>Arduino / ESP32, UART, ADC &amp; FSMs</li>
+            <li>Multi-Threaded UDP Sockets &amp; HTTP WAFs</li>
+            <li>Linux/Bash, PowerShell, Git/GitHub, HTML/CSS/JS</li>
+          </ul>
+        </div>
+        <div class="capability-group">
+          <h3>Leadership &amp; Operations</h3>
+          <ul>
+            <li>SGA Senate Vice President &amp; UR@DC Researcher</li>
+            <li>NTMA North Texas Recruitment Student Officer</li>
+            <li>ASME, DC Racing SAE, Mechatronics, NSBE, PTK</li>
+            <li>Founder, Cloak Consulting &amp; Field Ops Lead</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- 5. Contact Section -->
+    <!-- 6. Contact Section -->
     <section id="contact" class="contact">
       <h2>Get in Touch</h2>
       <p>Reach out for engineering opportunities, collaborations, or project inquiries.</p>
       <div class="direct-contact">
-        <button type="button" class="btn btn-secondary" id="copy-email" data-email="cloak.consulting@outlook.com">
-          Copy Email: cloak.consulting@outlook.com
+        <button type="button" class="btn btn-secondary" data-email="travisilex007@gmail.com">
+          Copy Engineering Email: travisilex007@gmail.com
+        </button>
+        <button type="button" class="btn btn-secondary" data-email="cloak.consulting@outlook.com">
+          Copy Consulting Email: cloak.consulting@outlook.com
         </button>
       </div>
 
@@ -176,12 +277,22 @@
   </main>
 
   <footer class="site-footer">
-    <p>&copy; 2026 Ilex Travis. All rights reserved.</p>
+    <p>&copy; 2026 Ilex Travis &middot; Irving, TX. All rights reserved.</p>
     <div class="social-links">
       <a href="https://linkedin.com/in/ilex-travis/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       <a href="https://github.com/ilex-dallascollege-travis" target="_blank" rel="noopener noreferrer">GitHub</a>
     </div>
   </footer>
+
+  <!-- Lightbox Modal (ready for Phase 2 project photos) -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Project photo viewer" hidden>
+    <div id="lightbox-backdrop" class="lightbox-backdrop"></div>
+    <div class="lightbox-dialog">
+      <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close photo viewer">&times;</button>
+      <img id="lightbox-img" alt="">
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
