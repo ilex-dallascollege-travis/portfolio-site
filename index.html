@@ -147,34 +147,151 @@
     <!-- 4. Projects Showcase -->
     <section id="projects" class="projects">
       <h2>Featured Projects &amp; Lab Hardware</h2>
+      <p class="section-intro">
+        Click any project photo or thumbnail to open the full-resolution viewer with detailed engineering descriptions and arrow navigation.
+      </p>
+
       <div class="project-grid">
+        <!-- Project 1: Pressurized Telemetry Rocket Launcher & Machining Lab -->
         <article class="project-card">
           <h3>Pressurized Telemetry Rocket Launcher &amp; Machining Lab Hardware</h3>
           <p class="project-tags">Mechanical Design &middot; Knee Mill &amp; 5-Axis CNC &middot; ESP32/Arduino &middot; Aug 2026 – Present</p>
+
+          <figure class="project-media">
+            <img
+              src="assets/images/projects/launcher-front-side.jpg"
+              alt="Front-right view of pressurized telemetry rocket launcher in the machining lab"
+              class="zoomable-img"
+              data-title="Front View — Right Side"
+              data-caption="Full pressurized telemetry rocket launcher assembly inside the Dallas College Richland Campus Machining Lab, showing the wheeled aluminum structural frame, pressurized tank bay, rotational turret, and launch barrel."
+            >
+            <figcaption>Front view (right side) &middot; Click any photo below to browse all 14 build photos &amp; notes.</figcaption>
+          </figure>
+
+          <div class="project-thumbs" aria-label="Pressurized rocket launcher gallery">
+            <button type="button" class="thumb-btn" data-src="assets/images/projects/launcher-top-turret.jpg" data-title="Topside Down View — Turret &amp; Rotational Baseplate" data-caption="View looking downwards slightly frontal across the degree-indexed aluminum rotational turntable, machined breech/barrel housing, and elevation mounting hardware.">
+              <img src="assets/images/projects/launcher-top-turret.jpg" alt="Topside view of rotational baseplate and breech assembly">
+            </button>
+            <button type="button" class="thumb-btn" data-src="assets/images/projects/launcher-front-barrel.jpg" data-title="Front View — Launch Barrel Alignment" data-caption="Direct frontal view down the launch barrel, upper structural frame, and lower pneumatic bay inside the machining lab.">
+              <img src="assets/images/projects/launcher-front-barrel.jpg" alt="Front view down missile barrel">
+            </button>
+            <button type="button" class="thumb-btn" data-src="assets/images/projects/launcher-back-pneumatics.jpg" data-title="Back View — Pneumatic Lines &amp; Frame" data-caption="Backside view slightly to the left showing the aluminum push-handle, pneumatic supply lines, air tank mounting bay, and heavy-duty transport wheels.">
+              <img src="assets/images/projects/launcher-back-pneumatics.jpg" alt="Backside view of launcher pneumatic lines and tank">
+            </button>
+            <button type="button" class="thumb-btn" data-src="assets/images/projects/machining-potentiometer-mount.jpg" data-title="Machined Slotted Aluminum Potentiometer Mount &amp; Blueprint" data-caption="Finished aluminum fixture placed beside its annotated engineering blueprint (2.75 in. x 2.85 in. overall, R0.13 slotted mounts, and shop-floor tolerance adjustments to 1.00 in., 0.650 in., and 0.260 in.).">
+              <img src="assets/images/projects/machining-potentiometer-mount.jpg" alt="Machined aluminum mount next to dimensional blueprint">
+            </button>
+            <button type="button" class="thumb-btn" data-src="assets/images/projects/machining-lab-knee-mills.jpg" data-title="Richland Campus Machining Lab — Manual Vertical Knee Mills" data-caption="Manual vertical knee mills and precision vises in the Richland Campus Machining Lab where functional aluminum launcher components were fabricated from raw stock.">
+              <img src="assets/images/projects/machining-lab-knee-mills.jpg" alt="Row of manual vertical knee mills in machining lab">
+            </button>
+            <button type="button" class="thumb-btn" data-src="assets/images/projects/launcher-cad-baseplate.jpg" data-title="3D CAD Rotational Baseplate &amp; Gear-Ratio Assembly" data-caption="Collaborative 3D CAD assembly modeling the rotational baseplate disc, drive motor shaft, and meshing gear-ratio potentiometer interface.">
+              <img src="assets/images/projects/launcher-cad-baseplate.jpg" alt="3D CAD model of rotational baseplate and gears">
+            </button>
+            <button type="button" class="thumb-btn" data-src="assets/images/projects/launcher-torque-analysis.jpg" data-title="Tilt-Arm Load Torque vs. Angle Analysis (0&deg; to 60&deg;)" data-caption="First-principles static load derivation for a 25 kg mass on a 7.25 in. moment arm over a 10 s lift: tau(theta) = 399.8 cos(theta) in-lbf, 39.1 J potential energy, 3.91 W average mechanical power (within 12V/2A = 24W supply), plus full 0&deg;–60&deg; lookup table and torque curve.">
+              <img src="assets/images/projects/launcher-torque-analysis.jpg" alt="Handwritten tilt arm torque vs angle analysis sheet">
+            </button>
+            <button type="button" class="thumb-btn" data-src="assets/images/projects/launcher-variables-spec.jpg" data-title="Rocket Launcher Drivetrain &amp; Power Variables Spec Sheet" data-caption="System sizing summary documenting the 10:1 worm-gear reduction (6 in. 60-tooth gear, 6-start worm, 1 RPM output / 10 RPM worm speed), 2x torque safety factor (30.2 in-lbf), 60&deg; tilt range, and 12V electrical constraints.">
+              <img src="assets/images/projects/launcher-variables-spec.jpg" alt="Variables data specification sheet for rocket launcher">
+            </button>
+            <button type="button" class="thumb-btn" data-src="assets/images/projects/launcher-gearing-sketch.jpg" data-title="Baseplate Gearing &amp; Potentiometer Ratio Concept" data-caption="Early mechanical engineering notes solving the 17 3/16 in. turntable diameter gearing problem, 1.5 in. motor-driven friction wheel, stop-and-hold requirements, and 290&deg;/100&deg; potentiometer range mapping.">
+              <img src="assets/images/projects/launcher-gearing-sketch.jpg" alt="Handwritten baseplate gearing and potentiometer ratio notes">
+            </button>
+            <button type="button" class="thumb-btn" data-src="assets/images/projects/launcher-whiteboard-spring-layer.jpg" data-title="Whiteboard Kinematics — 3-Layer Baseplate &amp; Spring Layer" data-caption="Full whiteboard derivation establishing the 3 in. to 17 3/16 in. (1:5.73) mechanical ratio, 1.60 potentiometer rotations (5.73 / 3.6), and Layer 3 spring-loaded tensioning architecture.">
+              <img src="assets/images/projects/launcher-whiteboard-spring-layer.jpg" alt="Whiteboard calculation of 3-layer baseplate and spring layer">
+            </button>
+            <button type="button" class="thumb-btn" data-src="assets/images/projects/launcher-whiteboard-layers-1-2.jpg" data-title="Whiteboard Layout — Layer 1 &amp; Layer 2 Geometry" data-caption="Side-profile elevation and top-down gear contact geometry mapping the 3 in. drive wheel against the 17 3/16 in. rotational plate.">
+              <img src="assets/images/projects/launcher-whiteboard-layers-1-2.jpg" alt="Whiteboard diagram of Layer 1 and Layer 2 gear geometry">
+            </button>
+            <button type="button" class="thumb-btn" data-src="assets/images/projects/launcher-feedback-loop-sketch.jpg" data-title="Potentiometer Sensor Feedback Loop Concept" data-caption="Conceptual feedback sketch coupling the rotational drive motor shaft to an upper rotary potentiometer for closed-loop angular position tracking.">
+              <img src="assets/images/projects/launcher-feedback-loop-sketch.jpg" alt="Handwritten potentiometer feedback loop sketch">
+            </button>
+            <button type="button" class="thumb-btn" data-src="assets/images/projects/launcher-power-budget-notes.jpg" data-title="Electrical Power &amp; Current-Draw Budget Notes" data-caption="Multi-rail power budgeting sheet accounting for 12V ESP32 and motor rails alongside 24V solenoids (V x A = W, ~4 A total estimate) and battery upgrade checkpoints once lift-and-tilt loads are attached.">
+              <img src="assets/images/projects/launcher-power-budget-notes.jpg" alt="Handwritten electrical power budget notes">
+            </button>
+          </div>
+
           <p>
             Derived tilt-arm static torque profiles (&tau;(&theta;) = 399.8 cos(&theta;) in-lbf across 0&deg;–60&deg; for a 25 lb payload) and sized a 10:1 worm-gear reduction (6 in., 60-tooth gear; 6-start worm; 2x safety factor; 12V/24V power budget). Fabricated functional hardware from raw stock on a manual vertical knee mill, participated in 1-on-1 CNC and 5-axis CAM mentorship (slotted potentiometer mount), and built ESP32/Arduino closed-loop pressure controls with a custom HTML telemetry dashboard.
           </p>
           <a href="#contact">Request Technical Spec Sheet &rarr;</a>
         </article>
 
+        <!-- Project 2: Embedded Pressure Regulation & Launch Controller -->
+        <article class="project-card">
+          <h3>Embedded Pressure Regulation &amp; Launch Controller</h3>
+          <p class="project-tags">Arduino C++ &middot; UART &middot; ADC &middot; Finite-State Machine (FSM) &middot; Nov – Dec 2026</p>
+
+          <figure class="project-media">
+            <img
+              src="assets/images/projects/controller-pressure-rig.jpg"
+              alt="Pressurized air tank chassis connected to wired microcontroller and relay control panel"
+              class="zoomable-img"
+              data-title="Pressure System &amp; Control Hardware"
+              data-caption="This is the pressurized hardware device controlled with my built program—showing the air reservoir, aluminum frame, and wired microcontroller, relay, and power-distribution board during bench integration."
+            >
+            <figcaption>Pressure system controlled with my built program &middot; Click to browse all 3 hardware photos.</figcaption>
+          </figure>
+
+          <div class="project-thumbs" aria-label="Embedded controller hardware photos">
+            <button type="button" class="thumb-btn" data-src="assets/images/projects/controller-electrical-bay.jpg" data-title="Electrical System Powering Pressurizer" data-caption="Lower chassis integration showing the yellow air tank, braided pressure line, relay/sensor wiring harness, and mounting hardware powering the pressurizer.">
+              <img src="assets/images/projects/controller-electrical-bay.jpg" alt="Electrical system powering pressurizer">
+            </button>
+            <button type="button" class="thumb-btn" data-src="assets/images/projects/controller-wiring-closeup.jpg" data-title="Close-Up — Pressurizer Wiring &amp; Tank Bay" data-caption="Close-up view of the lower bay wiring harness, pressure line connection, and internal chassis routing beneath the launcher turret.">
+              <img src="assets/images/projects/controller-wiring-closeup.jpg" alt="Close up of pressurizer tank and wiring harness">
+            </button>
+          </div>
+
+          <p>
+            Architected an Arduino C++ finite-state controller featuring a multi-base (binary / 0x hex) 9600-baud UART and keypad parser with A0 analog ADC fallback to regulate compressor PSI and drive an automated 16&times;2 LCD/LED launch countdown with deterministic safety states.
+          </p>
+          <a href="#contact">Request Circuit &amp; Firmware Notes &rarr;</a>
+        </article>
+
+        <!-- Project 3: 3-DOF Flight Dynamics & ProNav Simulator -->
         <article class="project-card">
           <h3>3-DOF Flight Dynamics &amp; ProNav Interceptor Simulator</h3>
           <p class="project-tags">Python &middot; NumPy / SciPy &middot; RK4 &middot; 3D Augmented ProNav &middot; WGS-84</p>
+
+          <figure class="project-media">
+            <img
+              src="assets/images/projects/pronav-trajectory.png"
+              alt="3-DOF ProNav Interceptor Engagement Dashboard showing trajectory, slant range, lateral G, and Mach profiles"
+              class="zoomable-img"
+              data-title="3D Augmented ProNav Interceptor Dashboard"
+              data-caption="Analytical CPA solver achieving 0.00 m Hit-to-Kill accuracy (Mach 7.42 peak, 12.89 g peak lateral acceleration) with adaptive 1,000 Hz terminal stepping and live CCSDS UDP downlink."
+            >
+            <figcaption>3D ProNav engagement dashboard: 0.00 m Hit-to-Kill CPA at Mach 7.42 (click to expand).</figcaption>
+          </figure>
+
           <p>
             Modular 3-DOF trajectory simulator using RK4 integration (&lt;1e-6 1-orbit energy drift), WGS-84 J2 gravity, rotating ECI/ECEF frames, 7-layer ISA 1976 atmosphere, transonic Mach drag, wind shear, Sutton-Graves aero-heating, and multi-stage propulsion. Features 3D Augmented Proportional Navigation (25 g saturation, adaptive 1,000 Hz terminal stepping, evasive targets, 0.00 m Hit-to-Kill CPA at Mach 7.42), an 8-point V&amp;V suite, and live CCSDS UDP downlink.
           </p>
           <a href="https://github.com/ilex-dallascollege-travis/flight-dynamics-sim" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
         </article>
 
+        <!-- Project 4: Satellite Telemetry & Ground-Station Link -->
         <article class="project-card">
           <h3>Satellite Telemetry &amp; Ground-Station Link</h3>
           <p class="project-tags">C++17 &middot; Python &middot; UDP Sockets (Winsock2/POSIX) &middot; CCSDS 133.0-B-2</p>
+
+          <figure class="project-media">
+            <img
+              src="assets/images/projects/sat-telemetry-main.png"
+              alt="Polar ground-station pass skyplot and SGP4 tracking output"
+              class="zoomable-img"
+              data-title="Python SGP4 Ground-Station Pass Skyplot"
+              data-caption="Polar radar pass tracker ingesting live CelesTrak TLEs to compute Azimuth, Elevation, Slant Range, and S-band Doppler shift over Grand Prairie, TX—paired with the C++17 CCSDS UDP telemetry engine."
+            >
+            <figcaption>SGP4 ground-station pass skyplot paired with C++17 CCSDS telemetry (click to expand).</figcaption>
+          </figure>
+
           <p>
             Multi-threaded C++17 binary telemetry engine implementing CCSDS 133.0-B-2 bit-level header packing, 12-byte payload serialization, CRC-16/CCITT-FALSE validation (check vector 0x29B1), and a cross-platform Winsock2/POSIX UDP listener with JSONL anomaly logging. Paired with a Python SGP4 ground-station tracker ingesting CelesTrak orbital elements; validated end-to-end across 201 live UDP frames with zero framing errors.
           </p>
           <a href="https://github.com/ilex-dallascollege-travis/sat-telemetry-link" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
         </article>
 
+        <!-- Project 5: Sentinel-WAF -->
         <article class="project-card">
           <h3>Sentinel-WAF — Web Application Firewall &amp; Red-Team Suite</h3>
           <p class="project-tags">Python &middot; Cybersecurity &middot; HTTP Reverse Proxy &middot; Red / Blue Team</p>
@@ -184,15 +301,7 @@
           <a href="https://github.com/ilex-dallascollege-travis/sentinel-waf" target="_blank" rel="noopener noreferrer">View Source on GitHub &rarr;</a>
         </article>
 
-        <article class="project-card">
-          <h3>Embedded Pressure Regulation &amp; Launch Controller</h3>
-          <p class="project-tags">Arduino C++ &middot; UART &middot; ADC &middot; Finite-State Machine (FSM)</p>
-          <p>
-            Architected an Arduino C++ finite-state controller featuring a multi-base (binary / 0x hex) 9600-baud UART and keypad parser with A0 analog ADC fallback to regulate compressor PSI and drive an automated 16&times;2 LCD/LED launch countdown with deterministic safety states.
-          </p>
-          <a href="#contact">Request Circuit &amp; Firmware Notes &rarr;</a>
-        </article>
-
+        <!-- Project 6: Algorithmic Trading Engine -->
         <article class="project-card">
           <h3>Algorithmic Trading Engine</h3>
           <p class="project-tags">Python &middot; MQL5 &middot; Quantitative Analysis &middot; HTML Diagnostics</p>
@@ -284,13 +393,23 @@
     </div>
   </footer>
 
-  <!-- Lightbox Modal (ready for Phase 2 project photos) -->
+  <!-- Interactive Gallery Lightbox Modal -->
   <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Project photo viewer" hidden>
     <div id="lightbox-backdrop" class="lightbox-backdrop"></div>
     <div class="lightbox-dialog">
       <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close photo viewer">&times;</button>
-      <img id="lightbox-img" alt="">
-      <p id="lightbox-caption" class="lightbox-caption"></p>
+      <div class="lightbox-stage">
+        <button type="button" id="lightbox-prev" class="lightbox-nav lightbox-prev" aria-label="Previous photo">&#8249;</button>
+        <img id="lightbox-img" alt="">
+        <button type="button" id="lightbox-next" class="lightbox-nav lightbox-next" aria-label="Next photo">&#8250;</button>
+      </div>
+      <div class="lightbox-meta">
+        <div class="lightbox-meta-top">
+          <h3 id="lightbox-title"></h3>
+          <span id="lightbox-counter" class="lightbox-counter"></span>
+        </div>
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+      </div>
     </div>
   </div>
 

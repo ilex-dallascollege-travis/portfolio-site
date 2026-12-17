@@ -60,18 +60,43 @@ resumeTabs.forEach((tab) => {
   });
 });
 
-// 4. Project Image Gallery, Graceful Missing-Photo Fallback & Lightbox
+// 4. Project Galleries, Graceful Fallback & Multi-Photo Lightbox
 const lightbox = document.getElementById("lightbox");
 const lightboxImg = document.getElementById("lightbox-img");
+const lightboxTitle = document.getElementById("lightbox-title");
+const lightboxCounter = document.getElementById("lightbox-counter");
 const lightboxCaption = document.getElementById("lightbox-caption");
 const lightboxClose = document.getElementById("lightbox-close");
 const lightboxBackdrop = document.getElementById("lightbox-backdrop");
+const lightboxPrev = document.getElementById("lightbox-prev");
+const lightboxNext = document.getElementById("lightbox-next");
 
-function openLightbox(src, alt, caption) {
-  if (!lightbox || !lightboxImg || !lightboxCaption) return;
-  lightboxImg.src = src;
-  lightboxImg.alt = alt || "Project photo";
-  lightboxCaption.textContent = caption || alt || "";
+let activeGallery = [];
+let activeIndex = 0;
+
+function renderLightboxSlide() {
+  if (!activeGallery.length || !lightboxImg) return;
+  const item = activeGallery[activeIndex];
+  lightboxImg.src = item.src;
+  lightboxImg.alt = item.alt || item.title || "Project photo";
+  if (lightboxTitle) lightboxTitle.textContent = item.title || "";
+  if (lightboxCaption) lightboxCaption.textContent = item.caption || "";
+  if (lightboxCounter) {
+    lightboxCounter.textContent =
+      activeGallery.length > 1
+        ? `${activeIndex + 1} / ${activeGallery.length}`
+        : "";
+  }
+  const hasMultiple = activeGallery.length > 1;
+  if (lightboxPrev) lightboxPrev.hidden = !hasMultiple;
+  if (lightboxNext) lightboxNext.hidden = !hasMultiple;
+}
+
+function openGallery(items, startIndex) {
+  if (!lightbox || !items.length) return;
+  activeGallery = items;
+  activeIndex = startIndex;
+  renderLightboxSlide();
   lightbox.hidden = false;
   document.body.style.overflow = "hidden";
 }
@@ -83,52 +108,83 @@ function closeLightbox() {
   document.body.style.overflow = "";
 }
 
-// Hide un-uploaded main project photos cleanly instead of showing broken icons
-document.querySelectorAll(".zoomable-img").forEach((img) => {
-  const hideFigure = () => {
-    const fig = img.closest(".project-media");
-    if (fig) fig.hidden = true;
-  };
-  img.addEventListener("error", hideFigure);
-  if (img.complete && img.naturalWidth === 0) hideFigure();
+function stepLightbox(delta) {
+  if (activeGallery.length < 2) return;
+  activeIndex = (activeIndex + delta + activeGallery.length) % activeGallery.length;
+  renderLightboxSlide();
+}
 
-  img.addEventListener("click", () => {
-    openLightbox(img.src, img.alt, img.dataset.caption);
+function collectCardGallery(card) {
+  const items = [];
+  const mainImg = card.querySelector(".zoomable-img");
+  if (mainImg && !mainImg.closest(".project-media")?.hidden) {
+    items.push({
+      src: mainImg.getAttribute("src"),
+      alt: mainImg.alt,
+      title: mainImg.dataset.title || card.querySelector("h3")?.textContent || "",
+      caption: mainImg.dataset.caption || mainImg.alt || ""
+    });
+  }
+  card.querySelectorAll(".thumb-btn:not([hidden])").forEach((btn) => {
+    const thumbImg = btn.querySelector("img");
+    items.push({
+      src: btn.dataset.src,
+      alt: thumbImg ? thumbImg.alt : "Project photo",
+      title: btn.dataset.title || card.querySelector("h3")?.textContent || "",
+      caption: btn.dataset.caption || (thumbImg ? thumbImg.alt : "")
+    });
   });
-});
+  return items;
+}
 
-// Hide un-uploaded thumbnails cleanly; open lightbox when present
-document.querySelectorAll(".thumb-btn").forEach((btn) => {
-  const img = btn.querySelector("img");
-  const hideThumb = () => {
-    btn.hidden = true;
-    const strip = btn.closest(".project-thumbs");
-    if (strip && !strip.querySelector(".thumb-btn:not([hidden])")) {
-      strip.hidden = true;
-    }
-  };
+document.querySelectorAll(".project-card").forEach((card) => {
+  const mainImg = card.querySelector(".zoomable-img");
+  if (mainImg) {
+    const hideFigure = () => {
+      const fig = mainImg.closest(".project-media");
+      if (fig) fig.hidden = true;
+    };
+    mainImg.addEventListener("error", hideFigure);
+    if (mainImg.complete && mainImg.naturalWidth === 0) hideFigure();
 
-  if (img) {
-    img.addEventListener("error", hideThumb);
-    if (img.complete && img.naturalWidth === 0) hideThumb();
+    mainImg.addEventListener("click", () => {
+      const gallery = collectCardGallery(card);
+      openGallery(gallery, 0);
+    });
   }
 
-  btn.addEventListener("click", () => {
-    openLightbox(
-      btn.dataset.src,
-      img ? img.alt : "Project photo",
-      btn.dataset.caption
-    );
+  card.querySelectorAll(".thumb-btn").forEach((btn) => {
+    const thumbImg = btn.querySelector("img");
+    const hideThumb = () => {
+      btn.hidden = true;
+      const strip = btn.closest(".project-thumbs");
+      if (strip && !strip.querySelector(".thumb-btn:not([hidden])")) {
+        strip.hidden = true;
+      }
+    };
+    if (thumbImg) {
+      thumbImg.addEventListener("error", hideThumb);
+      if (thumbImg.complete && thumbImg.naturalWidth === 0) hideThumb();
+    }
+
+    btn.addEventListener("click", () => {
+      const gallery = collectCardGallery(card);
+      const idx = gallery.findIndex((item) => item.src === btn.dataset.src);
+      openGallery(gallery, idx >= 0 ? idx : 0);
+    });
   });
 });
 
 if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
 if (lightboxBackdrop) lightboxBackdrop.addEventListener("click", closeLightbox);
+if (lightboxPrev) lightboxPrev.addEventListener("click", () => stepLightbox(-1));
+if (lightboxNext) lightboxNext.addEventListener("click", () => stepLightbox(1));
 
 document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && lightbox && !lightbox.hidden) {
-    closeLightbox();
-  }
+  if (!lightbox || lightbox.hidden) return;
+  if (event.key === "Escape") closeLightbox();
+  if (event.key === "ArrowLeft") stepLightbox(-1);
+  if (event.key === "ArrowRight") stepLightbox(1);
 });
 
 // 5. One-Click Email Copy (supports multiple copy buttons)
