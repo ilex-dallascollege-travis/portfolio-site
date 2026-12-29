@@ -311,43 +311,43 @@
           <a href="#contact">Request Architecture Summary &rarr;</a>
         </article>
 
-        <!-- Project 7: Artemis-Class Lunar South Pole Mission Suite -->
+                <!-- Project 7: Artemis-Class Lunar South Pole Mission Suite -->
         <article class="project-card">
           <h3>Artemis-Class Lunar South Pole Mission Suite</h3>
           <p class="project-tags">Python &middot; C++17 &middot; Systems Engineering &middot; GNC &middot; CI/CD</p>
           <p>
-            Integrated 3-repository digital twin built to NASA PDR standards &mdash; combining parametric mass, power, and X-band RF sizing (200.1 kg wet mass, 30% margin, +20.45 dB link), a deterministic C++17 flight software FSM with autonomous SAFE_MODE load shedding, a 336-hour lunar night thermal/battery solver (-20.01 &deg;C min, 58.4% battery remaining), and GNC TRN hazard avoidance diverting 10.77 m to a 2.86&deg; safe zone.
+            Integrated 3-repository aerospace mission architecture modeled on NASA L&rsquo;SPACE Preliminary Design Review (PDR) standards. Connects parametric mass, power, and X-band RF sizing (200.11 kg wet mass, 30% NASA dry-mass margin, +20.45 dB link), a deterministic C++17 flight software FSM with autonomous SAFE_MODE load shedding (85 W to 25 W), a 336-hour lunar night thermal/battery solver (-20.01 &deg;C min, 58.4% battery remaining), and GNC TRN hazard avoidance diverting 10.77 m to a 2.86&deg; safe zone.
           </p>
           <details style="margin: 0.75rem 0;">
             <summary style="cursor: pointer; font-weight: 600;">View Architecture Dashboards &amp; Simulation Plots (7)</summary>
             <div style="display: grid; gap: 1rem; margin-top: 0.75rem;">
               <figure style="margin: 0;">
-                <img src="assets/lunar-mca/mission_hud.jpeg" alt="Artemis-Class Lunar South Pole Mission Suite Overview HUD" style="width: 100%; border-radius: 6px;">
-                <figcaption style="font-size: 0.85rem; margin-top: 0.35rem;"><strong>1. Mission Architecture Digital Twin Overview:</strong> Unified 3-repository suite integrating parametric sizing, 336-hour thermal survival, GNC hazard avoidance, and C++17 flight software under automated GitHub Actions CI.</figcaption>
+                <img src="assets/lunar-mca/mission_hud.jpeg" alt="Artemis-Class Lunar South Pole Mission Suite Architecture Overview" style="width: 100%; border-radius: 6px;">
+                <figcaption style="font-size: 0.85rem; margin-top: 0.35rem;"><strong>Artemis-Class Lunar South Pole Mission Suite, Architecture Overview:</strong> Unified 3-repository digital twin integrating parametric sizing, C++17 flight software, 336-hour lunar night thermal survival, and GNC hazard avoidance under automated GitHub Actions CI.</figcaption>
+              </figure>
+              <figure style="margin: 0;">
+                <img src="assets/lunar-mca/sizing_chart.png" alt="Parametric Mass Budget and PDR Margin Verification" style="width: 100%; border-radius: 6px;">
+                <figcaption style="font-size: 0.85rem; margin-top: 0.35rem;"><strong>Parametric Mass Budget &amp; PDR Margin Verification:</strong> Python sizing output verifying 200.11 kg wet mass (30% NASA dry-mass margin, 2,100 m/s delta-v), 1.08 m&sup2; solar array footprint, and +20.45 dB X-band Earth-Moon link margin.</figcaption>
+              </figure>
+              <figure style="margin: 0;">
+                <img src="assets/lunar-mca/fsw_fsm.jpeg" alt="Deterministic C++17 Flight Software ConOps and Fault Injection" style="width: 100%; border-radius: 6px;">
+                <figcaption style="font-size: 0.85rem; margin-top: 0.35rem;"><strong>Deterministic C++17 Flight Software ConOps &amp; Fault Injection:</strong> Onboard state machine modeling nominal mission phases and autonomous SAFE_MODE transition&mdash;shedding load from 85 W to 25 W upon injected &lt;24.0 V bus voltage sag.</figcaption>
+              </figure>
+              <figure style="margin: 0;">
+                <img src="assets/lunar-mca/lunar_night_thermal.png" alt="336-Hour Lunar Night Thermal and Battery Survival" style="width: 100%; border-radius: 6px;">
+                <figcaption style="font-size: 0.85rem; margin-top: 0.35rem;"><strong>336-Hour (14-Day) Lunar Night Thermal &amp; Battery Survival:</strong> Transient lumped-capacitance solver proving electronics stay above -20.01 &deg;C (requirement &gt;= -40 &deg;C) using MLI, 12 W RHU, and a 20 W survival heater (52.64% duty cycle, 4,962.67 Wh remaining).</figcaption>
+              </figure>
+              <figure style="margin: 0;">
+                <img src="assets/lunar-mca/trn_hazard_map.png" alt="GNC Terrain-Relative Navigation Hazard Map and Divert" style="width: 100%; border-radius: 6px;">
+                <figcaption style="font-size: 0.85rem; margin-top: 0.35rem;"><strong>GNC Terrain-Relative Navigation (TRN) Hazard Map &amp; Divert:</strong> 40&times;40 m South Pole DEM slope classification flagging the nominal crater hazard at (20, 20) and executing a 10.77 m lateral divert to safe ground at (30, 16) (2.86&deg; slope, 1.44 m/s delta-v).</figcaption>
+              </figure>
+              <figure style="margin: 0;">
+                <img src="assets/lunar-mca/pdr_architecture.jpeg" alt="NASA L'SPACE MCA Preliminary Design Review Summary" style="width: 100%; border-radius: 6px;">
+                <figcaption style="font-size: 0.85rem; margin-top: 0.35rem;"><strong>NASA L&rsquo;SPACE MCA Preliminary Design Review (PDR) Summary:</strong> 3-repository submodule architecture, 5&times;5 NASA Risk Matrix, and Power/RF Trade Studies with all CI/CD verification checks passing.</figcaption>
               </figure>
               <figure style="margin: 0;">
                 <img src="assets/lunar-mca/systems_sizing.jpeg" alt="Systems Sizing and Packaging Architecture" style="width: 100%; border-radius: 6px;">
-                <figcaption style="font-size: 0.85rem; margin-top: 0.35rem;"><strong>2. Systems Sizing &amp; Packaging:</strong> Validates 200.11 kg wet mass (30% NASA dry-mass margin, 2,100 m/s &Delta;v), 1.08 m&sup2; solar array, 8,500 Wh battery, and +20.45 dB X-band link margin at 250 kbps.</figcaption>
-              </figure>
-              <figure style="margin: 0;">
-                <img src="assets/lunar-mca/sizing_chart.png" alt="Parametric Mass Budget and PDR Margin Verification Plot" style="width: 100%; border-radius: 6px;">
-                <figcaption style="font-size: 0.85rem; margin-top: 0.35rem;"><strong>3. Parametric Sizing Output (Python):</strong> Raw simulation verification of dry/propellant mass allocation and PDR margin thresholds.</figcaption>
-              </figure>
-              <figure style="margin: 0;">
-                <img src="assets/lunar-mca/fsw_fsm.jpeg" alt="C++17 Flight Software ConOps FSM and Fault Injection" style="width: 100%; border-radius: 6px;">
-                <figcaption style="font-size: 0.85rem; margin-top: 0.35rem;"><strong>4. C++17 Flight Software FSM &amp; Fault Injection:</strong> Deterministic ConOps state machine executing autonomous SAFE_MODE load shedding (85 W to 25 W) upon injected &lt;24.0 V bus voltage sag.</figcaption>
-              </figure>
-              <figure style="margin: 0;">
-                <img src="assets/lunar-mca/lunar_night_thermal.png" alt="336-Hour Lunar Night Thermal and Battery Survival Plot" style="width: 100%; border-radius: 6px;">
-                <figcaption style="font-size: 0.85rem; margin-top: 0.35rem;"><strong>5. 336-Hour Lunar Night Thermal &amp; Battery Survival (Python):</strong> Transient lumped-capacitance solver holding electronics at -20.01 &deg;C (vs. -40 &deg;C limit) with 4,962.67 Wh (58.4%) battery remaining.</figcaption>
-              </figure>
-              <figure style="margin: 0;">
-                <img src="assets/lunar-mca/trn_hazard_map.png" alt="GNC TRN Hazard Map and Divert Trajectory Plot" style="width: 100%; border-radius: 6px;">
-                <figcaption style="font-size: 0.85rem; margin-top: 0.35rem;"><strong>6. GNC TRN Hazard Map &amp; Divert (Python):</strong> 40&times;40 m South Pole DEM slope classification flagging the nominal crater hazard at (20, 20) and diverting 10.77 m to safe ground at (30, 16) (2.86&deg; slope, 1.44 m/s &Delta;v).</figcaption>
-              </figure>
-              <figure style="margin: 0;">
-                <img src="assets/lunar-mca/pdr_architecture.jpeg" alt="NASA L'SPACE MCA Preliminary Design Review Architecture" style="width: 100%; border-radius: 6px;">
-                <figcaption style="font-size: 0.85rem; margin-top: 0.35rem;"><strong>7. NASA PDR Architecture &amp; Risk Matrix:</strong> 3-repository submodule layout, 5&times;5 NASA Risk Matrix, and Power/RF Trade Studies with all CI/CD checks passing.</figcaption>
+                <figcaption style="font-size: 0.85rem; margin-top: 0.35rem;"><strong>Systems Sizing &amp; Packaging Architecture:</strong> Parametric systems engineering dashboard for an Artemis-class Lunar South Pole lander. Validates 200.11 kg wet mass (78.00 kg CBE dry mass + 30% NASA dry-mass margin = 101.40 kg, 98.71 kg propellant for 2,100 m/s delta-v), 1.08 m&sup2; low-angle solar array, 8,500 Wh battery for 72-hr shadow operations, and +20.45 dB X-band Earth-Moon link margin at 250 kbps.</figcaption>
               </figure>
             </div>
           </details>
