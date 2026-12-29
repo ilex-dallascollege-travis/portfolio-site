@@ -95,7 +95,7 @@
           <li><strong>Mechanical Engineering Intern — Dallas College (Aug 2026 – Present):</strong> Derived tilt-arm static torque profiles (&tau;(&theta;) = 399.8 cos(&theta;) in-lbf across 0&deg;–60&deg; for a 25 lb payload), sized a 10:1 worm-gear reduction (6 in., 60-tooth gear; 6-start worm; 2x safety factor; 12V/24V budget), machined functional hardware on a manual vertical knee mill, and built ESP32/Arduino pressure controls with an HTML telemetry dashboard.</li>
           <li><strong>Aerospace &amp; GNC Software:</strong> 3-DOF ProNav Flight Dynamics Simulator (RK4, WGS-84 J2, 7-layer ISA 1976, 0.00 m Hit-to-Kill CPA, 8-point V&amp;V) and multi-threaded C++17 CCSDS 133.0-B-2 Satellite Telemetry &amp; Python SGP4 Ground-Station Link (201 live UDP frames, zero framing errors).</li>
           <li><strong>Embedded &amp; Security:</strong> Arduino C++ UART/ADC finite-state launch controller and Sentinel-WAF Python reverse-proxy firewall (10/10 red-team pass rate).</li>
-          <li><strong>Education &amp; Leadership:</strong> Dallas College A.S. Pre-Mechanical/Aerospace Engineering (Expected May 2027), UR@DC Research Candidate, ASME, DC Racing SAE, Eastfield Mechatronics, SGA Senate VP, NTMA North Texas Recruitment Student Officer.</li>
+          <li><strong>Education &amp; Leadership:</strong> Dallas College A.S. Pre-Mechanical/Aerospace Engineering (Expected May 2027), UR@DC Research Candidate, ASME, DC Racing SAE, Eastfield Mechatronics, NTMA North Texas Recruitment Student Officer.</li>
         </ul>
         <div class="resume-actions">
           <a href="assets/docs/Ilex-Travis-Aerospace-Mechanical-Resume.pdf" class="btn btn-primary" download>Download Aerospace / Mechanical PDF</a>
@@ -135,7 +135,7 @@
           <li><strong>Founder &amp; Independent Consultant — Cloak Consulting (Nov 2026 – Present):</strong> Deliver structured career strategy, resume development, and analytical milestone plans while managing client intake and deliverables independently.</li>
           <li><strong>Operations &amp; Field Leadership:</strong> Operations Lead / Subcontractor at MLS Flooring &amp; EPC Flooring (May 2024 – Aug 2026) overseeing crews, daily assignments, vendor communications, and material logistics across active sites.</li>
           <li><strong>Retail Management &amp; Security:</strong> Store Protection Specialist at Ross Dress For Less (2026), Assistant Manager at Dollar Tree (Feb – May 2024), and Shift Manager at Taco Bell (Aug 2023 – Feb 2024) managing scheduling, inventory, bank deposits, and loss prevention.</li>
-          <li><strong>Technical &amp; Academic Foundation:</strong> Dallas College A.S. Mechanical Engineering (Expected May 2027), SGA Senate VP, NSBE, PTK, NSLS, STEM League, plus C++17, Python, Linux/Bash, PowerShell, and Git/GitHub engineering projects.</li>
+          <li><strong>Technical &amp; Academic Foundation:</strong> Dallas College A.S. Mechanical Engineering (Expected May 2027), NSBE, PTK, NSLS, STEM League, plus C++17, Python, Linux/Bash, PowerShell, and Git/GitHub engineering projects.</li>
         </ul>
         <div class="resume-actions">
           <a href="assets/docs/Ilex-Travis-General-Purpose-Resume.pdf" class="btn btn-primary" download>Download General Purpose PDF</a>
@@ -310,6 +310,49 @@
           </p>
           <a href="#contact">Request Architecture Summary &rarr;</a>
         </article>
+
+        <!-- Project 7: Artemis-Class Lunar South Pole Mission Suite -->
+        <article class="project-card">
+          <h3>Artemis-Class Lunar South Pole Mission Suite</h3>
+          <p class="project-tags">Python &middot; C++17 &middot; Systems Engineering &middot; GNC &middot; CI/CD</p>
+          <p>
+            Integrated 3-repository digital twin built to NASA PDR standards &mdash; combining parametric mass, power, and X-band RF sizing (200.1 kg wet mass, 30% margin, +20.45 dB link), a deterministic C++17 flight software FSM with autonomous SAFE_MODE load shedding, a 336-hour lunar night thermal/battery solver (-20.01 &deg;C min, 58.4% battery remaining), and GNC TRN hazard avoidance diverting 10.77 m to a 2.86&deg; safe zone.
+          </p>
+          <details style="margin: 0.75rem 0;">
+            <summary style="cursor: pointer; font-weight: 600;">View Architecture Dashboards &amp; Simulation Plots (7)</summary>
+            <div style="display: grid; gap: 1rem; margin-top: 0.75rem;">
+              <figure style="margin: 0;">
+                <img src="assets/lunar-mca/mission_hud.jpeg" alt="Artemis-Class Lunar South Pole Mission Suite Overview HUD" style="width: 100%; border-radius: 6px;">
+                <figcaption style="font-size: 0.85rem; margin-top: 0.35rem;"><strong>1. Mission Architecture Digital Twin Overview:</strong> Unified 3-repository suite integrating parametric sizing, 336-hour thermal survival, GNC hazard avoidance, and C++17 flight software under automated GitHub Actions CI.</figcaption>
+              </figure>
+              <figure style="margin: 0;">
+                <img src="assets/lunar-mca/systems_sizing.jpeg" alt="Systems Sizing and Packaging Architecture" style="width: 100%; border-radius: 6px;">
+                <figcaption style="font-size: 0.85rem; margin-top: 0.35rem;"><strong>2. Systems Sizing &amp; Packaging:</strong> Validates 200.11 kg wet mass (30% NASA dry-mass margin, 2,100 m/s &Delta;v), 1.08 m&sup2; solar array, 8,500 Wh battery, and +20.45 dB X-band link margin at 250 kbps.</figcaption>
+              </figure>
+              <figure style="margin: 0;">
+                <img src="assets/lunar-mca/sizing_chart.png" alt="Parametric Mass Budget and PDR Margin Verification Plot" style="width: 100%; border-radius: 6px;">
+                <figcaption style="font-size: 0.85rem; margin-top: 0.35rem;"><strong>3. Parametric Sizing Output (Python):</strong> Raw simulation verification of dry/propellant mass allocation and PDR margin thresholds.</figcaption>
+              </figure>
+              <figure style="margin: 0;">
+                <img src="assets/lunar-mca/fsw_fsm.jpeg" alt="C++17 Flight Software ConOps FSM and Fault Injection" style="width: 100%; border-radius: 6px;">
+                <figcaption style="font-size: 0.85rem; margin-top: 0.35rem;"><strong>4. C++17 Flight Software FSM &amp; Fault Injection:</strong> Deterministic ConOps state machine executing autonomous SAFE_MODE load shedding (85 W to 25 W) upon injected &lt;24.0 V bus voltage sag.</figcaption>
+              </figure>
+              <figure style="margin: 0;">
+                <img src="assets/lunar-mca/lunar_night_thermal.png" alt="336-Hour Lunar Night Thermal and Battery Survival Plot" style="width: 100%; border-radius: 6px;">
+                <figcaption style="font-size: 0.85rem; margin-top: 0.35rem;"><strong>5. 336-Hour Lunar Night Thermal &amp; Battery Survival (Python):</strong> Transient lumped-capacitance solver holding electronics at -20.01 &deg;C (vs. -40 &deg;C limit) with 4,962.67 Wh (58.4%) battery remaining.</figcaption>
+              </figure>
+              <figure style="margin: 0;">
+                <img src="assets/lunar-mca/trn_hazard_map.png" alt="GNC TRN Hazard Map and Divert Trajectory Plot" style="width: 100%; border-radius: 6px;">
+                <figcaption style="font-size: 0.85rem; margin-top: 0.35rem;"><strong>6. GNC TRN Hazard Map &amp; Divert (Python):</strong> 40&times;40 m South Pole DEM slope classification flagging the nominal crater hazard at (20, 20) and diverting 10.77 m to safe ground at (30, 16) (2.86&deg; slope, 1.44 m/s &Delta;v).</figcaption>
+              </figure>
+              <figure style="margin: 0;">
+                <img src="assets/lunar-mca/pdr_architecture.jpeg" alt="NASA L'SPACE MCA Preliminary Design Review Architecture" style="width: 100%; border-radius: 6px;">
+                <figcaption style="font-size: 0.85rem; margin-top: 0.35rem;"><strong>7. NASA PDR Architecture &amp; Risk Matrix:</strong> 3-repository submodule layout, 5&times;5 NASA Risk Matrix, and Power/RF Trade Studies with all CI/CD checks passing.</figcaption>
+              </figure>
+            </div>
+          </details>
+          <a href="https://github.com/ilex-dallascollege-travis/lunar-mca-mission-suite" target="_blank" rel="noopener noreferrer">View Source on GitHub &rarr;</a>
+        </article>
       </div>
     </section>
 
@@ -347,7 +390,7 @@
         <div class="capability-group">
           <h3>Leadership &amp; Operations</h3>
           <ul>
-            <li>SGA Senate Vice President &amp; UR@DC Researcher</li>
+            <li>UR@DC Researcher</li>
             <li>NTMA North Texas Recruitment Student Officer</li>
             <li>ASME, DC Racing SAE, Mechatronics, NSBE, PTK</li>
             <li>Founder, Cloak Consulting &amp; Field Ops Lead</li>
